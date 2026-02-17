@@ -45,6 +45,6 @@ demonstrates practical problem-solving using relational data.
 It is intended for learning, practice, and interview preparation.
 
 ## How to Use
-1. Open the `ecommerce_analysis.sql` file
+1. Open the `ecommerce_analysis..sql` file
 2. Execute the queries in PostgreSQL using pgAdmin
 3. Review table creation, data insertion, and analytical queries
